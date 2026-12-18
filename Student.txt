@@ -1,3 +1,5 @@
 Name:Ranjana M
 Class:3rd 'B'
 USN:4MU25CS109
+Branch:CSE
+College:MRIT
